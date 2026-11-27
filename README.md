@@ -73,16 +73,3 @@ npx.cmd cap open android
 
 No aparelho, teste o cadastro, a captura de foto e localização e a publicação. Faça login com outra conta para verificar a leitura do feed e a restrição das ações ao dono. Consulte a [documentação do Capacitor para Android](https://capacitorjs.com/docs/android).
 
-## Publicação no GitHub
-
-Em uma máquina com Git e GitHub CLI autenticados, inicie o repositório local e publique com o nome do card:
-
-```powershell
-git init -b main
-git add .
-git commit -m "Inicializa MVP BuracoZero Asfalto"
-gh repo create mvp-aluno12-buracozero --public --source . --remote origin --push
-```
-
-Envie a URL pública e os três prints na resposta da atividade no Classroom.
-
