@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Protótipo | BuracoZero Asfalto</title>
+  <link rel="stylesheet" href="../../src/ui.css" />
+  <script defer src="prototipo.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand"><span class="brand-icon" aria-hidden="true">◆</span><span>BuracoZero <small>ASFALTO</small></span></div>
+      <a href="#login" class="logout" id="logout" hidden>Sair</a>
+    </header>
+    <div id="login">
+      <div class="login-hero">
+        <div class="road" aria-hidden="true"></div>
+        <span class="hero-pin" aria-hidden="true" style="font-size: 3.5rem">◆</span>
+        <h1>Ruas mais<br />seguras.</h1>
+        <p>Reporte buracos e postes apagados no seu bairro.</p>
+      </div>
+      <section class="content login-content">
+        <h2 id="auth-title">Entre na sua conta</h2>
+        <form class="stack" id="auth">
+          <label>E-mail<input type="email" placeholder="voce@exemplo.com" autocomplete="off" /></label>
+          <label>Senha<input type="password" placeholder="Sua senha" autocomplete="off" /></label>
+          <button class="primary" id="auth-submit">Entrar →</button>
+        </form>
+        <button class="text-button" id="auth-toggle">Ainda não tem conta? Cadastre-se</button>
+        <p class="demo-note">Protótipo · Entre sem preencher os campos.</p>
+      </section>
+    </div>
+    <section class="content" id="feed" hidden>
+      <p class="eyebrow">MODO DEMONSTRAÇÃO</p>
+      <h1>Feed do Bairro</h1>
+      <p class="subtitle">Ocorrências compartilhadas pela comunidade.</p>
+      <button class="primary mt-5" id="new">＋ Novo relato</button>
+      <div class="feed-heading"><h2>Ocorrências</h2><span id="count"></span></div>
+      <div class="stack" id="reports"></div>
+    </section>
+    <section class="content" id="reportar" hidden>
+      <a class="back" href="#feed">← Voltar ao feed</a>
+      <h1 id="report-title">Reportar Via</h1>
+      <p class="subtitle">Registre o problema com foto e localização.</p>
+      <form class="stack report-form" id="report-form">
+        <fieldset>
+          <legend>Tipo de ocorrência</legend>
+          <div class="type-options">
+            <label class="type"><input type="radio" name="tipo" value="Buraco" checked /><span>△ Buraco</span></label>
+            <label class="type"><input type="radio" name="tipo" value="Poste apagado" /><span>☼ Poste apagado</span></label>
+          </div>
+        </fieldset>
+        <label>Rua ou ponto de referência<input name="rua" required maxlength="180" placeholder="Ex.: Rua das Palmeiras, 120" /></label>
+        <div class="evidence">
+          <h2>Evidências</h2>
+          <button type="button" class="evidence-row" id="photo">
+            <span class="tile" aria-hidden="true">▣</span><span><strong>Adicionar foto</strong><small id="photo-state">Simular câmera</small></span>
+          </button>
+          <button type="button" class="evidence-row" id="gps">
+            <span class="tile" aria-hidden="true">◎</span><span><strong>Capturar localização</strong><small id="gps-state">Simular GPS</small></span>
+          </button>
+        </div>
+        <button class="primary" id="report-submit">Publicar relato →</button>
+        <p class="demo-note">Foto e GPS são simulados neste protótipo.</p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
+
