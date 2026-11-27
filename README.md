@@ -26,7 +26,7 @@ Buracos em vias públicas e postes apagados causam acidentes e precisam de mapea
 
 | Login | Reportar Via | Reportar Via com foto |
 | --- | --- | --- |
-| ![Tela de login do BuracoZero](docs/prints/1.png) | ![Formulário para reportar uma ocorrência](docs/prints/2.png) | ![Formulário com foto anexada e busca do GPS em andamento](docs/prints/3.png) |
+| ![Tela de login do BuracoZero](docs/prints/login-celular.png) | ![Formulário para reportar uma ocorrência](docs/prints/reportar-via-celular.png) | ![Formulário com foto anexada e busca do GPS em andamento](docs/prints/reportar-via-com-foto-celular.png) |
 
 ## Projeto local
 
